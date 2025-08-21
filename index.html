@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Maryanne’s 15th Birthday Quest 🎂✨</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #2c003e, #ff77ff);
+      font-family: "Trebuchet MS", sans-serif;
+      color: white;
+      text-align: center;
+      padding: 40px;
+      overflow-x: hidden;
+    }
+    h1 {
+      font-size: 2.5em;
+      text-shadow: 0 0 15px #ff66cc;
+      animation: glow 2s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff4da6, 0 0 20px #ff4da6; }
+      to   { text-shadow: 0 0 20px #ff99cc, 0 0 30px #ff99cc; }
+    }
+    .btn {
+      background: #ff4da6;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1.2em;
+      margin: 15px;
+      border-radius: 12px;
+      cursor: pointer;
+      color: white;
+      transition: 0.3s;
+      box-shadow: 0 0 10px rgba(255, 100, 200, 0.7);
+    }
+    .btn:hover {
+      background: #ff80bf;
+      transform: scale(1.1);
+    }
+    .hidden {
+      display: none;
+    }
+    .message {
+      font-size: 1.3em;
+      margin-top: 20px;
+      animation: fadeIn 1.2s ease-in;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px);}
+      to   { opacity: 1; transform: translateY(0);}
+    }
+    .final {
+      font-size: 1.5em;
+      font-weight: bold;
+      color: #ffe066;
+      text-shadow: 0 0 15px #fff, 0 0 30px #ff66ff;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Maryanne’s 15th Birthday Quest 🎂</h1>
+  <p>Click the buttons to continue your magical adventure!</p>
+
+  <button class="btn" onclick="showStep(1)">🚪 Enter the Enchanted Party</button>
+
+  <div id="step1" class="hidden message">
+    You open the glowing doors and step into a hall filled with 🎈 balloons & ✨ sparkles.  
+    <br><br>
+    <button class="btn" onclick="showStep(2)">🔍 Look for Friends</button>
+  </div>
+
+  <div id="step2" class="hidden message">
+    Your friends cheer: “Happy Birthday Maryanne!” 🥳 They hand you a mysterious map... 🗺️  
+    <br><br>
+    <button class="btn" onclick="showStep(3)">🎂 Follow the Cake Trail</button>
+  </div>
+
+  <div id="step3" class="hidden message">
+    The map leads you to a glowing cake tower 🎂🔥 surrounded by candles.  
+    <br><br>
+    <button class="btn" onclick="showStep(4)">🎁 Open the Treasure Chest</button>
+  </div>
+
+  <div id="step4" class="hidden message">
+    Inside the chest is a shining scroll… ✨  
+    <br><br>
+    <p class="final">“Happy 15th Birthday Maryanne! 💖<br>
+    Wishing you laughter, adventure, and magical memories forever!”</p>
+    🎊🎈🎂✨
+  </div>
+
+  <script>
+    function showStep(step) {
+      document.getElementById("step" + step).classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
